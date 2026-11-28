@@ -73,7 +73,7 @@ const Page = () => {
           </p>
         </div>
 
-        <h2 className="font-ogg-trial text-[28px] sm:text-[36px] leading-[1.3] text-[hsl(var(--text-primary))] mt-16 sm:mt-20">
+        <h2 id="terms-and-conditions" className="scroll-mt-24 font-ogg-trial text-[28px] sm:text-[36px] leading-[1.3] text-[hsl(var(--text-primary))] mt-16 sm:mt-20">
           Terms and conditions
         </h2>
 
