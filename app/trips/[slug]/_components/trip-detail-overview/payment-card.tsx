@@ -4,7 +4,9 @@ import { formatAmount, percentage } from "@/lib/utils";
 import useGeneralStore from "@/stores/generalStore";
 import usePaymentCard from "@/hooks/payment/usePaymentCard";
 import { cn } from "@/lib/utils";
-import PaymentTermsDrawer from "./payment-terms-drawer";
+// Instalment drawer hidden – restore by re-enabling this import and <PaymentTermsDrawer /> below
+// import PaymentTermsDrawer from "./payment-terms-drawer";
+import Link from "next/link";
 
 const PaymentCard = () => {
   const { selectedCurrency } = useGeneralStore();
@@ -93,7 +95,14 @@ const PaymentCard = () => {
         <p className="text-[16px] leading-[24px] text-[hsl(var(--text-secondary))]">
           Flexible payment plans are available
         </p>
-        <PaymentTermsDrawer />
+        {/* Instalment drawer hidden – restore by re-enabling <PaymentTermsDrawer /> here and removing the Link */}
+        {/* <PaymentTermsDrawer /> */}
+        <Link
+          href="/legal#terms-and-conditions"
+          className="text-[16px] text-secondary-irish-green underline leading-[24px]"
+        >
+          Learn More
+        </Link>
       </div>
     </div>
   );
