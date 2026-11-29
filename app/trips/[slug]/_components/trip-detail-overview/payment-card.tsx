@@ -98,7 +98,7 @@ const PaymentCard = () => {
         {/* Instalment drawer hidden – restore by re-enabling <PaymentTermsDrawer /> here and removing the Link */}
         {/* <PaymentTermsDrawer /> */}
         <Link
-          href="/legal#terms-and-conditions"
+          href="/how-to-book"
           className="text-[16px] text-secondary-irish-green underline leading-[24px]"
         >
           Learn More
